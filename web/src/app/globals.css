@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --color-navy: #0a1a35;
+  --color-navy-soft: #102a52;
+  --color-midnight: #050c1d;
+  --color-ice: #f5f8ff;
+  --color-slate: #62718a;
+  --color-sky: #2a7fff;
+  --color-orange: #ff6b35;
+  --color-white: #ffffff;
+  --background: radial-gradient(
+      circle at 10% 20%,
+      rgba(42, 127, 255, 0.15),
+      transparent 45%
+    ),
+    var(--color-navy);
+  --foreground: var(--color-white);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-navy: var(--color-navy);
+  --color-navy-soft: var(--color-navy-soft);
+  --color-midnight: var(--color-midnight);
+  --color-ice: var(--color-ice);
+  --color-slate: var(--color-slate);
+  --color-sky: var(--color-sky);
+  --color-orange: var(--color-orange);
+  --color-white: var(--color-white);
+  --font-sans: var(--font-sans, "Poppins", system-ui, sans-serif);
+  --shadow-card: 0 20px 40px rgba(6, 17, 36, 0.35);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: rgba(42, 127, 255, 0.35);
+  color: var(--color-white);
+}
